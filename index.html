@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MuseLearn — Learn Music Production, Mixing &amp; Mastering</title>
+  <meta name="description" content="A free, interactive course that takes you from total beginner to confident producer. Learn the fundamentals, production, mixing, and mastering — with hands-on audio demos." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%238b5cf6'/%3E%3Cpath d='M11 9v10.2A3.5 3.5 0 1 0 13 22V13l8-2v6.2A3.5 3.5 0 1 0 23 19V7z' fill='%23fff'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <!-- SVG gradient defs for progress rings -->
+  <svg width="0" height="0" style="position:absolute">
+    <defs>
+      <linearGradient id="ringgrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#a78bfa" />
+        <stop offset="100%" stop-color="#22d3ee" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="#/" class="brand" aria-label="MuseLearn home">
+        <span class="brand-mark">
+          <svg viewBox="0 0 32 32" fill="none"><path d="M11 9v10.2A3.5 3.5 0 1 0 13 22V13l8-2v6.2A3.5 3.5 0 1 0 23 19V7z" fill="#0a0b0f"/></svg>
+        </span>
+        <span>Muse<span class="gradient-text">Learn</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#/">Home</a>
+        <a href="#/curriculum">Curriculum</a>
+        <a href="#/glossary">Glossary</a>
+        <a href="#/about">About</a>
+        <a href="#/lesson/what-is-production" class="nav-cta">Start learning</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <!-- APP ROOT -->
+  <main id="app"></main>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"><span class="ic">✓</span><span id="toastMsg"></span></div>
+
+  <script src="js/glossary.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/content-foundations.js"></script>
+  <script src="js/content-production.js"></script>
+  <script src="js/content-mixing.js"></script>
+  <script src="js/content-mastering.js"></script>
+  <script src="js/curriculum.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
