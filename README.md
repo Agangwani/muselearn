@@ -1,5 +1,7 @@
 # 🎧 MuseLearn
 
+**Live demo:** https://agangwani.github.io/muselearn/ *(published by `.github/workflows/pages.yml` once the PR is merged and Pages is enabled — Settings → Pages → Source: GitHub Actions)*
+
 A free, **interactive** learning platform that takes a complete beginner from *"I've never opened a DAW"* all the way to confidently **producing, mixing, and mastering** their own music.
 
 No build step, no dependencies, no accounts — it's a self-contained static site that runs anywhere.
